@@ -1,0 +1,35 @@
+{
+    "Jogadores": [
+        {
+            "nome": "neymar",
+            "clube": "Santos FC",
+            "nacionalidade": "BRA",
+            "idade": 34,
+            "numero": 10
+        },
+
+        {
+           "nome": "Ibraimovic",
+            "clube": "Aprosentado",
+            "nacionalidade": "SUE",
+            "idade": 44,
+            "numero": 9
+        },
+
+        {
+            "nome": "Zico",
+            "clube": "Aprosentado",
+            "nacionalidade": "BRA",
+            "idade": 73,
+            "numero": 6
+        },
+
+        {
+            "nome": "Kaká",
+            "clube": "Aprosentado",
+            "nacionalidade": "BRA",
+            "idade": 44,
+            "numero": 7
+        }
+    ]
+}
